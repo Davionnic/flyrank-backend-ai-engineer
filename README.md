@@ -36,6 +36,12 @@ AI Fluency + Backend track work for **Dave Andrei Almia Gallo**.
 ### Web Scraping (Planned)
 - [`projects/polite-scraper/`](projects/polite-scraper/) — **BE-05**: Polite Books-to-Scrape scraper (60 books, cache, validation, run report)
 
+### Usage metering & billing
+- [`projects/llm-metering-billing/`](projects/llm-metering-billing/) — Backend capstone: FastAPI usage metering, quotas, and Stripe test webhooks
+
+### Personal site
+- [`projects/personal-site/`](projects/personal-site/) — Multipage portfolio site, live at https://davionnic.github.io/flyrank-backend-ai-engineer/
+
 ---
 
 **Note for submissions**: All paths reference files within this monorepo structure.
